@@ -1,0 +1,35 @@
+{
+  "tasks": [
+    {
+      "task": "Node",
+      "status": "completed",
+      "id": "o8Y8tVd5S_4"
+    },
+    {
+      "task": "Node js preparation",
+      "status": "completed",
+      "id": "n6n0BtEe50A"
+    }
+  ],
+  "users": [
+    {
+      "name": "Srivani",
+      "email": "srivani@gmail.com",
+      "password": "Srivani@123",
+      "task": [
+        "o8Y8tVd5S_4"
+      ],
+      "id": "a0L2UOMO6DY"
+    },
+    {
+      "name": "umair ahmed",
+      "email": "umairahmed@gmail.com",
+      "password": "Umair@123",
+      "task": [
+        "n6n0BtEe50A"
+      ],
+      "id": "lG5BW1QhT3w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
