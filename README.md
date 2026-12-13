@@ -31,13 +31,11 @@ A React-based web application that allows users to register, log in, manage thei
 **Frontend**
 - React.js
 - JavaScript (ES6+)
-- HTML5
 - Tailwind CSS
 - React Router DOM
 - Context API
 
 **Backend / Mock API**
-- Node.js
 - JSON Server
 - REST API
 
